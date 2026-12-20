@@ -15,3 +15,7 @@ Numbers of the paper that come from public sources outside this repository, each
 | 60 % string similarity in the agreement a; weights c and a | The converter `tei--epidoc-amt` (Linked Open Ogham). The AMT files in `data/ogham/amt/` are its output and the input of the checks here | The rule is in the converter, not in this repository; no sensitivity test of the threshold has been made |
 
 Everything else the paper reports as a count is recomputed by `python py\main.py`.
+
+## Barony identifiers (checked 2026-12-20)
+
+Wikidata Q59419929 (Corkaguiny, instance of barony Q853565) carries P402 (OpenStreetMap relation ID) 5304974, so the pair "Q59419929 / OSM 5304974" in Fig. 3C and Fig. 4 is consistent. The OSM relation itself is tagged `wikidata=Q1127558` (Dingle Peninsula, whose own P402 is 11247814): the tag on the OSM side points to the peninsula, not to the barony. The paper uses the boundary of relation 5304974 and the Wikidata item that links to it.
