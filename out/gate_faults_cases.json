@@ -1,0 +1,202 @@
+[
+ {
+  "graph": "Dingle",
+  "fault": "(none) baseline",
+  "kind": "baseline",
+  "injected": 0,
+  "found": 0,
+  "note": "conforms=False, violations=0, warnings=14"
+ },
+ {
+  "graph": "Dingle",
+  "fault": "window statement: age model removed (P33)",
+  "kind": "form",
+  "injected": 14,
+  "found": 14,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Dingle",
+  "fault": "window statement: dating assignment removed (P15)",
+  "kind": "form",
+  "injected": 14,
+  "found": 14,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Dingle",
+  "fault": "window statement: inWindow removed",
+  "kind": "form",
+  "injected": 14,
+  "found": 14,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Dingle",
+  "fault": "window statement: type removed (P2)",
+  "kind": "form",
+  "injected": 14,
+  "found": 14,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Dingle",
+  "fault": "window statement: type outside the list",
+  "kind": "form",
+  "injected": 14,
+  "found": 14,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Dingle",
+  "fault": "window coverage: type outside the list",
+  "kind": "form",
+  "injected": 10,
+  "found": 10,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Dingle",
+  "fault": "dataset: title removed",
+  "kind": "form",
+  "injected": 8,
+  "found": 8,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Dingle",
+  "fault": "dataset: spatial coverage removed",
+  "kind": "form",
+  "injected": 8,
+  "found": 8,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Dingle",
+  "fault": "dataset: licence removed",
+  "kind": "form",
+  "injected": 8,
+  "found": 0,
+  "found_as_warning": 8
+ },
+ {
+  "graph": "Dingle",
+  "fault": "proxy assertion: confidence outside the list",
+  "kind": "form",
+  "injected": 4,
+  "found": 4,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Dingle",
+  "fault": "proxy assertion: distance removed",
+  "kind": "form",
+  "injected": 4,
+  "found": 4,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Dingle",
+  "fault": "window statement: age model swapped for another one",
+  "kind": "meaning",
+  "injected": 14,
+  "found": 0,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Dingle",
+  "fault": "window statement: type swapped for another statement's",
+  "kind": "meaning",
+  "injected": 14,
+  "found": 2,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Dingle",
+  "fault": "window statement: inWindow swapped for another's",
+  "kind": "meaning",
+  "injected": 14,
+  "found": 0,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Ogham",
+  "fault": "(none) baseline",
+  "kind": "baseline",
+  "injected": 0,
+  "found": 0,
+  "note": "conforms=False, violations=0, warnings=1"
+ },
+ {
+  "graph": "Ogham",
+  "fault": "reading: method removed",
+  "kind": "form",
+  "injected": 19,
+  "found": 19,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Ogham",
+  "fault": "reading: evidence removed",
+  "kind": "form",
+  "injected": 19,
+  "found": 19,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Ogham",
+  "fault": "reading: weight removed",
+  "kind": "form",
+  "injected": 19,
+  "found": 19,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Ogham",
+  "fault": "reading: type removed",
+  "kind": "form",
+  "injected": 18,
+  "found": 0,
+  "found_as_warning": 18
+ },
+ {
+  "graph": "Ogham",
+  "fault": "reading: type outside the list",
+  "kind": "form",
+  "injected": 18,
+  "found": 18,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Ogham",
+  "fault": "reading: weight out of range (1.7)",
+  "kind": "form",
+  "injected": 19,
+  "found": 19,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Ogham",
+  "fault": "reading: weight changed, sum no longer 1",
+  "kind": "form",
+  "injected": 19,
+  "found": 19,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Ogham",
+  "fault": "reading: type swapped (vagueness / uncertainty)",
+  "kind": "meaning",
+  "injected": 18,
+  "found": 0,
+  "found_as_warning": 0
+ },
+ {
+  "graph": "Ogham",
+  "fault": "reading: weights swapped between two readings of a stone",
+  "kind": "meaning",
+  "injected": 15,
+  "found": 0,
+  "found_as_warning": 0
+ }
+]

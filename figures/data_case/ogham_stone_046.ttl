@@ -1,0 +1,57 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix data: <http://data.ogham.link/crm/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix ogham: <http://ontology.ogham.link/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+data:stone_I_KER_046 a ogham:OghamStone,
+        crm:E22_Human-Made_Object ;
+    rdfs:label "Com Dhíneol Thuaidh | Coumeenoole North (I-KER-046)" ;
+    ogham:recordStatus "numbered" ;
+    crm:P1_is_identified_by "I-KER-046" ;
+    crm:P53_has_former_or_current_location data:findspot_I_KER_046 .
+
+data:findspot_I_KER_046 a ogham:Place,
+        crm:E53_Place ;
+    rdfs:label "findspot of I-KER-046 (Coumeenoole North, Co. Kerry, Ireland)" ;
+    ogham:geoStatus "asserted" ;
+    crm:P2_has_type data:placetype_findspot ;
+    crm:P3_has_note "national grid: 430623, 598263" ;
+    crm:P89_falls_within data:place_Ireland_Co_Kerry_Coumeenoole_North ;
+    geo:asWKT "POINT(-10.473175 52.110277)"^^geo:wktLiteral .
+
+data:place_Ireland a ogham:Place,
+        crm:E53_Place ;
+    rdfs:label "Ireland"@en ;
+    crm:P2_has_type data:placetype_country .
+
+data:place_Ireland_Co_Kerry a ogham:Place,
+        crm:E53_Place ;
+    rdfs:label "Co. Kerry"@en ;
+    crm:P2_has_type data:placetype_county ;
+    crm:P89_falls_within data:place_Ireland .
+
+data:place_Ireland_Co_Kerry_Coumeenoole_North a ogham:Place,
+        crm:E53_Place ;
+    rdfs:label "Coumeenoole North"@en,
+        "An Dún Mór"@ga,
+        "Com Dhíneol Thuaidh"@ga ;
+    crm:P2_has_type data:placetype_townland ;
+    crm:P3_has_note "Coumeenoole North ; Dunmore Head" ;
+    crm:P89_falls_within data:place_Ireland_Co_Kerry ;
+    skos:closeMatch <https://www.logainm.ie/en/1394328>,
+        <https://www.logainm.ie/en/22572> .
+
+data:placetype_country a crm:E55_Type ;
+    rdfs:label "country"@en .
+
+data:placetype_county a crm:E55_Type ;
+    rdfs:label "county"@en .
+
+data:placetype_findspot a crm:E55_Type ;
+    rdfs:label "findspot"@en .
+
+data:placetype_townland a crm:E55_Type ;
+    rdfs:label "townland"@en .
+

@@ -1,0 +1,127 @@
+{
+ "rows": [
+  {
+   "stone": "gigha1",
+   "source_markers": {
+    "unclear": 4,
+    "supplied": 0,
+    "gap": 6
+   },
+   "source_rdg": 4,
+   "source_doubt": true,
+   "statements": 5,
+   "typed": 5,
+   "weights": [
+    0.2727,
+    0.1818,
+    0.0909
+   ]
+  },
+  {
+   "stone": "coomleagh-east",
+   "source_markers": {
+    "unclear": 2,
+    "supplied": 0,
+    "gap": 2
+   },
+   "source_rdg": 1,
+   "source_doubt": true,
+   "statements": 2,
+   "typed": 2,
+   "weights": [
+    0.6154,
+    0.3846
+   ]
+  },
+  {
+   "stone": "garranes",
+   "source_markers": {
+    "unclear": 0,
+    "supplied": 6,
+    "gap": 0
+   },
+   "source_rdg": 0,
+   "source_doubt": true,
+   "statements": 1,
+   "typed": 1,
+   "weights": [
+    1.0
+   ]
+  },
+  {
+   "stone": "ballinrannig6",
+   "source_markers": {
+    "unclear": 0,
+    "supplied": 0,
+    "gap": 0
+   },
+   "source_rdg": 0,
+   "source_doubt": false,
+   "statements": 1,
+   "typed": 0,
+   "weights": [
+    1.0
+   ]
+  },
+  {
+   "stone": "dyke",
+   "source_markers": {
+    "unclear": 24,
+    "supplied": 0,
+    "gap": 18
+   },
+   "source_rdg": 0,
+   "source_doubt": true,
+   "statements": 1,
+   "typed": 1,
+   "weights": [
+    1.0
+   ]
+  },
+  {
+   "stone": "blackwaterfoot-1",
+   "source_markers": {
+    "unclear": 4,
+    "supplied": 0,
+    "gap": 6
+   },
+   "source_rdg": 6,
+   "source_doubt": true,
+   "statements": 8,
+   "typed": 8,
+   "weights": [
+    0.3913,
+    0.3077,
+    0.2769,
+    0.2609,
+    0.2174,
+    0.1385,
+    0.1304
+   ]
+  },
+  {
+   "stone": "bishop-loch",
+   "source_markers": {
+    "unclear": 0,
+    "supplied": 0,
+    "gap": 4
+   },
+   "source_rdg": 0,
+   "source_doubt": true,
+   "statements": 1,
+   "typed": 1,
+   "weights": [
+    1.0
+   ]
+  }
+ ],
+ "loss": [],
+ "invent": [],
+ "statements": 19,
+ "weight_values": 13,
+ "ambiguous": [
+  0.1818,
+  1.0
+ ],
+ "recoverable": 13
+}

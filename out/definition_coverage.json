@@ -1,0 +1,15 @@
+[
+ {
+  "ontology": "Ogham",
+  "classes": 38,
+  "with_definition": 0,
+  "crm_anchors": 9,
+  "anchors_with_scope_note": 9
+ },
+ {
+  "ontology": "geo-lod",
+  "classes": 42,
+  "with_definition": 41,
+  "files": 5
+ }
+]

@@ -1,0 +1,149 @@
+[
+ {
+  "station": "1 Ogham ontology (classes)",
+  "terms": 38,
+  "reach_crm": 38,
+  "no_crm": 0,
+  "distinct_crm_classes": 9,
+  "largest_group": 13,
+  "groups": {
+   "D1_Digital_Object": [
+    "Repository"
+   ],
+   "E1_CRM_Entity": [
+    "AMT_Entity"
+   ],
+   "E22_Human-Made_Object": [
+    "Book",
+    "InformationCarrier",
+    "OghamCollection",
+    "OghamStone",
+    "OghamStone_CIIC",
+    "OghamStone_CISP",
+    "OghamStone_O3D",
+    "OghamStone_Squirrel"
+   ],
+   "E36_Visual_Item": [
+    "FormulaWord",
+    "NomenclatureWord",
+    "OghamName",
+    "Word"
+   ],
+   "E39_Actor": [
+    "Actor",
+    "ActorEntity",
+    "OghamTribe",
+    "Person",
+    "ResearchSoftwareEngineer"
+   ],
+   "E53_Place": [
+    "Barony",
+    "CivilParish",
+    "County",
+    "ElectoralDevision",
+    "GeographicLocation",
+    "Island",
+    "OghamClusterRegion",
+    "OghamSite",
+    "Place",
+    "PlaceCollection",
+    "Province",
+    "State",
+    "Townland"
+   ],
+   "E55_Type": [
+    "Material",
+    "ReferenceChain",
+    "Sandstone",
+    "Stone_Material"
+   ],
+   "TX1_Written_Text": [
+    "Inscription"
+   ],
+   "TX7_Written_Text_Segment": [
+    "Reading"
+   ]
+  },
+  "lost": [],
+  "note": ""
+ },
+ {
+  "station": "2a geo-lod CI (instance types)",
+  "terms": 11,
+  "reach_crm": 11,
+  "no_crm": 0,
+  "distinct_crm_classes": 8,
+  "largest_group": 2,
+  "groups": {
+   "A2_Stratigraphic_Volume_Unit": [
+    "A2_Stratigraphic_Volume_Unit",
+    "CIArchaeologicalSite"
+   ],
+   "E13_Attribute_Assignment": [
+    "Georeferencing"
+   ],
+   "E27_Site": [
+    "CIFindspot",
+    "Site"
+   ],
+   "E53_Place": [
+    "Place"
+   ],
+   "E70_Thing": [
+    "Entity"
+   ],
+   "E78_Curated_Holding": [
+    "FeatureCollection"
+   ],
+   "E7_Activity": [
+    "Activity"
+   ],
+   "SP6_Declarative_Place": [
+    "Point",
+    "SP6_Declarative_Place"
+   ]
+  },
+  "lost": [],
+  "note": ""
+ },
+ {
+  "station": "2b geo-lod CI (spatial type values)",
+  "terms": 13,
+  "reach_crm": 0,
+  "no_crm": 13,
+  "distinct_crm_classes": 0,
+  "largest_group": 0,
+  "groups": {},
+  "lost": [
+   "ArchaeologicalSite",
+   "Bight",
+   "Cave",
+   "InhabitedPlace",
+   "Island",
+   "Lake",
+   "Maar",
+   "ModernRegion",
+   "Mountain",
+   "Plateau",
+   "Sink",
+   "Supervolcano",
+   "UnknownCategory"
+  ],
+  "note": "values of geolod:hasSpatialType",
+  "findspots_per_value": {
+   "InhabitedPlace": 22,
+   "UnknownCategory": 20,
+   "ArchaeologicalSite": 9,
+   "Cave": 9,
+   "Lake": 5,
+   "Plateau": 4,
+   "Bight": 3,
+   "Maar": 3,
+   "Sink": 1,
+   "Mountain": 1,
+   "Supervolcano": 1,
+   "Island": 1,
+   "ModernRegion": 1
+  }
+ }
+]

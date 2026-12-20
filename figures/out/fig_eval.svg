@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1760" height="834" viewBox="0 0 1760 834"><rect width="1760" height="834" fill="#ffffff"/><defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#000"/></marker></defs><rect x="6.0" y="492.0" width="1748.0" height="330.0" rx="18" fill="#fff" stroke="#c5cdd9" stroke-width="4"/>
+<rect x="888.0" y="6.0" width="866.0" height="470.0" rx="18" fill="#fff" stroke="#c5cdd9" stroke-width="4"/>
+<rect x="6.0" y="6.0" width="866.0" height="470.0" rx="18" fill="#fff" stroke="#c5cdd9" stroke-width="4"/>
+<rect x="34" y="28" width="40" height="40" rx="6" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="54.0" y="56.8" font-family="Fira Sans" font-size="26" font-weight="500" fill="#fff" text-anchor="middle">A</text>
+<text x="90.0" y="58.0" font-family="Fira Sans" font-size="28" font-weight="500" fill="#1f1f1d" text-anchor="start">What the class keeps</text>
+<text x="34.0" y="120.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Ogham classes</text>
+<rect x="414" y="98" width="170" height="32" rx="5" fill="#e2e8f0" stroke="#000" stroke-width="1.5"/>
+<rect x="414" y="98" width="170.0" height="32" rx="5" fill="#9a3412" stroke="#000" stroke-width="1.5"/>
+<text x="600.0" y="120.0" font-family="Fira Sans" font-size="24" font-weight="700" fill="#1f1f1d" text-anchor="start">38 of 38</text>
+<text x="34.0" y="170.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">geo-lod instance types</text>
+<rect x="414" y="148" width="170" height="32" rx="5" fill="#e2e8f0" stroke="#000" stroke-width="1.5"/>
+<rect x="414" y="148" width="170.0" height="32" rx="5" fill="#9a3412" stroke="#000" stroke-width="1.5"/>
+<text x="600.0" y="170.0" font-family="Fira Sans" font-size="24" font-weight="700" fill="#1f1f1d" text-anchor="start">11 of 11</text>
+<text x="34.0" y="220.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">geo-lod spatial type values</text>
+<rect x="414" y="198" width="170" height="32" rx="5" fill="#e2e8f0" stroke="#000" stroke-width="1.5"/>
+<text x="600.0" y="220.0" font-family="Fira Sans" font-size="24" font-weight="700" fill="#1f1f1d" text-anchor="start">0 of 13</text>
+<text x="34.0" y="270.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Ogham classes sharing E22</text>
+<rect x="414" y="248" width="170" height="32" rx="5" fill="#e2e8f0" stroke="#000" stroke-width="1.5"/>
+<rect x="414" y="248" width="35.8" height="32" rx="5" fill="#4c1d95" stroke="#000" stroke-width="1.5"/>
+<text x="600.0" y="270.0" font-family="Fira Sans" font-size="24" font-weight="700" fill="#1f1f1d" text-anchor="start">8 of 38</text>
+<rect x="34" y="316" width="26" height="26" rx="5" fill="#9a3412" stroke="#000" stroke-width="1.5"/>
+<text x="74.0" y="336.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">reaches a CIDOC CRM class</text>
+<rect x="434" y="316" width="26" height="26" rx="5" fill="#e2e8f0" stroke="#000" stroke-width="1.5"/>
+<text x="474.0" y="336.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">stays a label</text>
+<text x="34.0" y="374.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#55544f" text-anchor="start">The 38 Ogham classes reach 9 CRM classes; 8 of the 38, among them the</text>
+<text x="34.0" y="406.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#55544f" text-anchor="start">stone and its collection, share E22 Human-Made Object, so the nearest</text>
+<text x="34.0" y="438.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#55544f" text-anchor="start">CRM class alone does not keep the difference.</text>
+<rect x="916" y="28" width="40" height="40" rx="6" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="936.0" y="56.8" font-family="Fira Sans" font-size="26" font-weight="500" fill="#fff" text-anchor="middle">B</text>
+<text x="972.0" y="58.0" font-family="Fira Sans" font-size="28" font-weight="500" fill="#1f1f1d" text-anchor="start">Questions the graphs answer</text>
+<text x="916.0" y="124.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Stones with a reading statement inside the hub?</text>
+<rect x="1616" y="100" width="110" height="48" rx="24" fill="#9a3412" stroke="#000" stroke-width="1.5"/>
+<text x="1671.0" y="134.0" font-family="Fira Sans" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">1 of 7</text>
+<text x="916.0" y="202.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Kilmore samples in AD 400–700 under every age model, under</text>
+<text x="916.0" y="234.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">one only?</text>
+<rect x="1616" y="194" width="110" height="48" rx="24" fill="#9a3412" stroke="#000" stroke-width="1.5"/>
+<text x="1671.0" y="228.0" font-family="Fira Sans" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">6 | 1</text>
+<text x="916.0" y="312.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Window statements typed vague, FW?</text>
+<rect x="1616" y="288" width="110" height="48" rx="24" fill="#9a3412" stroke="#000" stroke-width="1.5"/>
+<text x="1671.0" y="322.0" font-family="Fira Sans" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">12 | 2</text>
+<text x="916.0" y="390.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Dataset statements typed FW?</text>
+<rect x="1592.0" y="366" width="134.0" height="48" rx="24" fill="#9a3412" stroke="#000" stroke-width="1.5"/>
+<text x="1659.0" y="400.0" font-family="Fira Sans" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">10 of 10</text>
+<text x="916.0" y="448.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#55544f" text-anchor="start">Each answer is a SPARQL count on the graphs.</text>
+<rect x="34" y="514" width="40" height="40" rx="6" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="54.0" y="542.8" font-family="Fira Sans" font-size="26" font-weight="500" fill="#fff" text-anchor="middle">C</text>
+<text x="90.0" y="544.0" font-family="Fira Sans" font-size="28" font-weight="500" fill="#1f1f1d" text-anchor="start">Doubt by type</text>
+<text x="34.0" y="598.0" font-family="Fira Sans" font-size="24" font-weight="700" fill="#1f1f1d" text-anchor="start">Ogham readings (19 statements, 7 stones)</text>
+<text x="34.0" y="650.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Uncertainty</text>
+<rect x="224" y="628" width="260" height="32" rx="5" fill="#166534" stroke="#000" stroke-width="1.5"/>
+<text x="498.0" y="650.0" font-family="Fira Sans" font-size="24" font-weight="700" fill="#1f1f1d" text-anchor="start">10</text>
+<text x="34.0" y="696.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">FW</text>
+<rect x="224" y="674" width="130" height="32" rx="5" fill="#9a3412" stroke="#000" stroke-width="1.5"/>
+<text x="368.0" y="696.0" font-family="Fira Sans" font-size="24" font-weight="700" fill="#1f1f1d" text-anchor="start">5</text>
+<text x="34.0" y="742.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Vagueness</text>
+<rect x="224" y="720" width="78" height="32" rx="5" fill="#4c1d95" stroke="#000" stroke-width="1.5"/>
+<text x="316.0" y="742.0" font-family="Fira Sans" font-size="24" font-weight="700" fill="#1f1f1d" text-anchor="start">3</text>
+<text x="34.0" y="788.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">no type</text>
+<rect x="224" y="766" width="26" height="32" rx="5" fill="#9aa3af" stroke="#000" stroke-width="1.5"/>
+<text x="264.0" y="788.0" font-family="Fira Sans" font-size="24" font-weight="700" fill="#1f1f1d" text-anchor="start">1</text>
+<text x="896.0" y="598.0" font-family="Fira Sans" font-size="24" font-weight="700" fill="#1f1f1d" text-anchor="start">Dingle window statements</text>
+<text x="896.0" y="650.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">sample, vague</text>
+<rect x="1126" y="628" width="312" height="32" rx="5" fill="#4c1d95" stroke="#000" stroke-width="1.5"/>
+<text x="1452.0" y="650.0" font-family="Fira Sans" font-size="24" font-weight="700" fill="#1f1f1d" text-anchor="start">12</text>
+<text x="896.0" y="696.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">sample, FW</text>
+<rect x="1126" y="674" width="52" height="32" rx="5" fill="#9a3412" stroke="#000" stroke-width="1.5"/>
+<text x="1192.0" y="696.0" font-family="Fira Sans" font-size="24" font-weight="700" fill="#1f1f1d" text-anchor="start">2</text>
+<text x="896.0" y="742.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">dataset, FW</text>
+<rect x="1126" y="720" width="260" height="32" rx="5" fill="#9a3412" stroke="#000" stroke-width="1.5"/>
+<text x="1400.0" y="742.0" font-family="Fira Sans" font-size="24" font-weight="700" fill="#1f1f1d" text-anchor="start">10</text>
+<text x="896.0" y="800.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#55544f" text-anchor="start">Weights are a modelling rule, not probabilities.</text></svg>

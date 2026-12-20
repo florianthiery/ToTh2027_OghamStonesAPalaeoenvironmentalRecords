@@ -1,0 +1,22 @@
+{
+  "_source": "Transcript of HANDOVER-DINGLE-ToTh.md (sections 2-4) and data/datasets.csv, geo-lod tag dingle-v0.1 (Research-Squirrel-Engineers/GeoScience-FAIRification-LOD, dingle/); runs of 2026-12-16/17. The Ogham window AD 400-700 (1550-1250 BP) is a working assumption of the author.",
+  "chain": {"stones": 256, "coordinates": 257, "hub_wikidata": "Q59419929", "hub_osm": "5304974"},
+  "proxies": [
+    {"title": "Kilmore, KLM 1 (pollen)", "term": "has local proxy", "where": "inside the hub \u00b7 10.2 km \u00b7 medium",
+     "window": ["6\u20137 pollen samples, by chronology"],
+     "says": ["local vegetation, fire, organic content"],
+     "not": ["climate alone; ages are points, one 14C", "date at window depth; at 112 cm Chron2", "(1259 BP) is in, Chron1 (1241 BP) out"]},
+    {"title": "BALLIN, Ballinloghig Lake (pollen)", "term": "has local proxy", "where": "inside the hub \u00b7 6.7 km \u00b7 low",
+     "window": ["0\u20131 samples, by age model"],
+     "says": ["long-term local vegetation"],
+     "not": ["anything on AD 400\u2013700: no 14C date", "is younger than 4.1 ka BP"]},
+    {"title": "Crag Cave, stalagmite CC3 (SISAL v3)", "term": "has regional proxy", "where": "outside \u00b7 57.9 km \u00b7 low",
+     "window": ["3\u20137 samples, by age model"],
+     "says": ["regional hydroclimate (oxygen isotopes)"],
+     "not": ["conditions on Dingle: the cave lies", "outside the hub"]},
+    {"title": "Ballygisheen Bog (tephra)", "term": "has regional time anchor", "where": "outside \u00b7 32.4 km \u00b7 medium",
+     "window": ["none: the layers are Hekla AD 1104, 1947"],
+     "says": ["dated anchors for Kerry records, last", "millennium"],
+     "not": ["anything on AD 400\u2013700"]}
+  ]
+}

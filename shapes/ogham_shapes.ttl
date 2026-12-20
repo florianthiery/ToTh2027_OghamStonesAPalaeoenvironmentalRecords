@@ -1,0 +1,34 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix amt: <http://academic-meta-tool.xyz/vocab#> .
+@prefix fw: <http://w3id.org/fw_ontology/> .
+@prefix ogham: <http://ontology.ogham.link/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix ogs: <http://data.ogham.link/shapes/> .
+
+# Gate for the Ogham reading statements (ToTh 2027). Written for this evaluation: the AMT output had no gate.
+# A reading statement is a reified statement with predicate ogham:hasReading; the evaluation script adds
+# rdf:type ogham:ReadingStatement to each of them, and ogham:ReadingSubject to the stone or inscription they describe, before validation.
+ogs:ReadingShape a sh:NodeShape ; sh:targetClass ogham:ReadingStatement ;
+  sh:property [ sh:path fw:hasMethod ; sh:minCount 1 ] ;
+  sh:property [ sh:path fw:derivedFrom ; sh:minCount 1 ] ;
+  sh:property [ sh:path amt:weight ; sh:minCount 1 ] ;
+  sh:property [ sh:path fw:hasType ; sh:minCount 1 ; sh:severity sh:Warning ] ;
+  sh:property [ sh:path fw:hasType ; sh:in ( fw:Vagueness fw:Uncertainty fw:FuzzinessWobbliness ) ] .
+
+ogs:WeightShape a sh:NodeShape ; sh:targetSubjectsOf amt:weight ;
+  sh:property [ sh:path amt:weight ; sh:datatype xsd:decimal ; sh:minExclusive 0 ; sh:maxInclusive 1 ] .
+
+ogs:StoneSumShape a sh:NodeShape ; sh:targetClass ogham:ReadingSubject ;
+  sh:sparql [ a sh:SPARQLConstraint ;
+    sh:message "The weights of the readings of one stone or inscription do not sum to 1." ;
+    sh:prefixes ogs:shapes ;
+    sh:select """SELECT $this WHERE { { SELECT $this (SUM(?w) AS ?s) WHERE { ?st rdf:subject $this ; rdf:predicate ?p ; amt:weight ?w .
+        FILTER(?p IN (<http://ontology.ogham.link/hasReading>, <http://ontology.ogham.link/hasInscriptionReading>)) } GROUP BY $this }
+        FILTER(ABS(?s - 1) > 0.002) }""" ] .
+
+ogs:shapes a owl:Ontology ;
+  sh:declare [ sh:prefix "rdf" ; sh:namespace "http://www.w3.org/1999/02/22-rdf-syntax-ns#"^^xsd:anyURI ] ,
+             [ sh:prefix "amt" ; sh:namespace "http://academic-meta-tool.xyz/vocab#"^^xsd:anyURI ] .

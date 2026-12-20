@@ -1,0 +1,18 @@
+{
+ "ogham_statements": 19,
+ "ogham_types": {
+  "Vagueness": 3,
+  "Uncertainty": 10,
+  "FuzzinessWobbliness": 5
+ },
+ "ogham_untyped": 1,
+ "stones": 7,
+ "stones_in_hub": 1,
+ "window_by_type": {
+  "FuzzinessWobbliness": 2,
+  "Vagueness": 12
+ },
+ "coverage_by_type": {
+  "FuzzinessWobbliness": 10
+ }
+}
