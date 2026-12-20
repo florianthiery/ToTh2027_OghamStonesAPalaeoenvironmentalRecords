@@ -1,6 +1,6 @@
 # Ogham stones and palaeoenvironmental records: checks and figures for ToTh 2027
 
-Supplementary repository for the extended abstract *Words that Hold the Graph Together: Classes as Terms in a Knowledge Graph of Ogham Stones and Palaeoenvironmental Records, Carrying Vagueness and Uncertainty* (ToTh 2027, Florian Thiery, Fiona Schenk, Peter A. Thiery). Everything the paper reports as a count can be rerun from here; the inputs are copies kept in `data/`.
+Supplementary repository for the extended abstract *Words that Hold the Graph Together: Classes as Terms in a Knowledge Graph of Ogham Stones and Palaeoenvironmental Records, Carrying Vagueness and Uncertainty* (ToTh 2027, Florian Thiery, Fiona Schenk, Peter A. Thiery). The counts of the paper are recomputed from here, from the input copies kept in `data/`; four numbers that come from public sources outside the repository (506 editions, 477 / 29 coordinates, the Wikidata class, P131 of the Corkaguiny items) are documented in `docs/PROVENANCE.md`, and the last of them has its own network script, `py\wikidata_check.py`.
 
 ## Run (Windows cmd, one line)
 
@@ -19,6 +19,7 @@ Figures (after the checks): `pip install resvg_py pillow rdflib && cd figures &&
 | `doubt_loss.py` | Does the doubt marked in the EpiDoc source (unclear, supplied, gap, apparatus) reach a typed statement? Can the type be read back from the weight alone? | Evaluation, Doubt | `doubt_loss.md` |
 | `definition_coverage.py` | Which classes carry a written definition (the third leg of concept, term, definition)? | Evaluation, Meaning | `definition_coverage.md` |
 | `gate_faults_cases.py` | Which seeded faults do the SHACL gates of the Dingle and Ogham graphs catch? | Evaluation, The gate | `gate_faults_cases.md` |
+| `wikidata_check.py` (network, not in `main.py`) | Does any P131 chain of the 256 Ogham items inside the barony pass Corkaguiny? | The geoscientific case | `wikidata_check.md` |
 
 ## Layout
 
