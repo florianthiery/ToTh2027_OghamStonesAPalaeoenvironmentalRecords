@@ -7,5 +7,6 @@ Chain passes a place labelled Kerry: 238
 
 Direct P131 values:
 
+- County Kerry: 238
 
 Items without any P131: 18

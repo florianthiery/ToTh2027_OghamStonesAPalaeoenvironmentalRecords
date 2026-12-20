@@ -53,18 +53,20 @@ def main():
     for i in range(0, len(qids), CHUNK):
         part = qids[i:i + CHUNK]
         values = " ".join(f"wd:{q}" for q in part)
-        q = f"""SELECT ?item ?anc ?ancLabel ?direct WHERE {{
+        q = f"""SELECT ?item ?anc ?ancLabel WHERE {{
           VALUES ?item {{ {values} }}
           ?item wdt:P131+ ?anc .
-          OPTIONAL {{ ?item wdt:P131 ?d . BIND(IF(?d = ?anc, "1", "") AS ?direct) }}
           SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }}
         }}"""
         for b in sparql(q):
-            item = b["item"]["value"].rsplit("/", 1)[1]
-            label = b["ancLabel"]["value"]
-            chain[item].add(label)
-            if b.get("direct", {}).get("value") == "1":
-                direct[item].add(label)
+            chain[b["item"]["value"].rsplit("/", 1)[1]].add(b["ancLabel"]["value"])
+        q = f"""SELECT ?item ?dLabel WHERE {{
+          VALUES ?item {{ {values} }}
+          ?item wdt:P131 ?d .
+          SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }}
+        }}"""
+        for b in sparql(q):
+            direct[b["item"]["value"].rsplit("/", 1)[1]].add(b["dLabel"]["value"])
         print(f"  {min(i + CHUNK, len(qids))}/{len(qids)}")
         time.sleep(1.5)
 

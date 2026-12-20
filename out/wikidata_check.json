@@ -3,7 +3,9 @@
   "with_P131_chain": 238,
   "chain_passes_Corkaguiny": 0,
   "chain_passes_Kerry": 238,
-  "direct_P131_values": {},
+  "direct_P131_values": {
+    "County Kerry": 238
+  },
   "items_without_P131": [
     "Q116299067",
     "Q130602052",
