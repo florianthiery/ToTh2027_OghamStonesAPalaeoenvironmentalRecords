@@ -85,7 +85,7 @@ def main():
     win = inst(f, CX, top, NW, 'E52 Time-Span', 'Ogham window AD 400\u2013700', 'working assumption')
     prd = inst(f, CX, win['y1'] + GAP + 22, NW, 'E12 Production', 'Making of the stones', 'carries the window')
     stn = inst(f, CX, prd['y1'] + GAP + 22, NW, 'E22 Human-Made Object', 'Wikidata Ogham items', f"{n['stones']} concept items, typed E22", GREEN, '#fff')
-    loc = inst(f, CX, stn['y1'] + GAP + 22, NW, 'E53 Place', 'Stone locations', f"{n['coordinates']} coordinates, {LOCATIONS} places")
+    loc = inst(f, CX, stn['y1'] + GAP + 22, NW, 'E53 Place', 'Stone locations', f"{n['coordinates']} findspots, {LOCATIONS} places")
     hub = inst(f, CX, loc['y1'] + GAP + 22, NW, 'E53 Place', 'Corkaguiny barony', f"{n['hub_wikidata']} \u00b7 OSM {n['hub_osm']}")
     link(f, (prd['cx'], prd['y0']), (win['cx'], win['y1']), ['P4 has time-span'])
     link(f, (stn['cx'], stn['y0']), (prd['cx'], prd['y1']), ['P108i was', 'produced by'])

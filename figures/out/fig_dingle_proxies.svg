@@ -66,7 +66,7 @@
 <rect x="148.5" y="938.0" width="127.0" height="34" rx="17.0" fill="#9a3412" stroke="#000" stroke-width="1.5"/>
 <text x="212.0" y="963.2" font-family="Fira Sans" font-size="24" font-weight="500" fill="#fff" text-anchor="middle">E53 Place</text>
 <text x="212.0" y="1010.0" font-family="Fira Sans" font-size="28" font-weight="500" fill="#1f1f1d" text-anchor="middle">Stone locations</text>
-<text x="212.0" y="1040.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#55544f" text-anchor="middle">257 coordinates, 60 places</text>
+<text x="212.0" y="1040.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#55544f" text-anchor="middle">257 findspots, 60 places</text>
 <rect x="17.0" y="1228" width="390" height="130" rx="16" fill="#e2e8f0" stroke="#000" stroke-width="2"/>
 <rect x="148.5" y="1240.0" width="127.0" height="34" rx="17.0" fill="#9a3412" stroke="#000" stroke-width="1.5"/>
 <text x="212.0" y="1265.2" font-family="Fira Sans" font-size="24" font-weight="500" fill="#fff" text-anchor="middle">E53 Place</text>

@@ -38,7 +38,7 @@ def wrap(t, w):
     return out + [cur]
 
 
-R1, HA = 6, 470
+R1, HA = 6, 510
 HC = 330
 f = gb.Fig('fig_eval', R1 + HA + 16 + HC + 12, gb.W)
 wA = wB = (gb.W - 12 - 16) // 2
@@ -56,6 +56,9 @@ f.o.append(f'<rect x="{xA + PAD}" y="{y + 4}" width="26" height="26" rx="5" fill
 f.text(xA + PAD + 40, y + 24, 'reaches a CIDOC CRM class', gb.MIN_TYPE, 400, INK, 'start')
 f.o.append(f'<rect x="{xA + PAD + 400}" y="{y + 4}" width="26" height="26" rx="5" fill="{GREY}" stroke="#000" stroke-width="1.5"/>')
 f.text(xA + PAD + 440, y + 24, 'stays a label', gb.MIN_TYPE, 400, INK, 'start')
+y += 36
+f.o.append(f'<rect x="{xA + PAD}" y="{y + 4}" width="26" height="26" rx="5" fill="{TERM}" stroke="#000" stroke-width="1.5"/>')
+f.text(xA + PAD + 40, y + 24, 'shares E22 as the nearest class', gb.MIN_TYPE, 400, INK, 'start')
 y += 62
 for ln in wrap(f"The {o['terms']} Ogham classes reach {nd} CRM classes; {e22} of the {o['terms']}, among them the stone and its collection, share E22 Human-Made Object, so the nearest CRM class alone does not keep the difference.", wA - 2 * PAD):
     f.text(xA + PAD, y, ln, gb.MIN_TYPE, 400, MUT, 'start'); y += 32
@@ -65,7 +68,7 @@ gb.pframe(f, xB, R1, wB, HA); title(f, xB + PAD, R1 + 22, 'B', 'Questions the gr
 qs = [('Stones with a reading statement inside the hub?', f"{hp['stones_in_hub']} of {hp['stones']}"),
       ('Kilmore samples in AD 400\u2013700 under every age model, under one only?', f'{KIL_EVERY} | {KIL_ONE}'),
       ('Window statements typed vague, FW?', f"{hp['window_by_type']['Vagueness']} | {hp['window_by_type']['FuzzinessWobbliness']}"),
-      ('Dataset statements typed FW?', f"{hp['coverage_by_type']['FuzzinessWobbliness']} of {DATASET_STATEMENTS}")]
+      ('Coverage statements typed FW?', f"{hp['coverage_by_type']['FuzzinessWobbliness']} of {DATASET_STATEMENTS}")]
 y = R1 + TH + 30
 for q, a in qs:
     pw_ = max(110, tw(a, 28, 700) + 36); lines = wrap(q, wB - 2 * PAD - pw_ - 24)
@@ -91,7 +94,7 @@ for lab, n, col in rows:
 x1 = 6 + gb.W // 2 + 10
 f.text(x1, yy, 'Dingle window statements', gb.MIN_TYPE, 700, INK, 'start')
 y2 = yy + 44
-lvl = [('sample, vague', hp['window_by_type']['Vagueness'], TERM), ('sample, FW', hp['window_by_type']['FuzzinessWobbliness'], CLS), ('dataset, FW', hp['coverage_by_type']['FuzzinessWobbliness'], CLS)]
+lvl = [('sample, vague', hp['window_by_type']['Vagueness'], TERM), ('sample, FW', hp['window_by_type']['FuzzinessWobbliness'], CLS), ('coverage, FW', hp['coverage_by_type']['FuzzinessWobbliness'], CLS)]
 for lab, n, col in lvl:
     f.text(x1, y2 + 8, lab, gb.MIN_TYPE, 400, INK, 'start')
     f.o.append(f'<rect x="{x1 + 230}" y="{y2 - 14}" width="{n * 26}" height="32" rx="5" fill="{col}" stroke="#000" stroke-width="1.5"/>')

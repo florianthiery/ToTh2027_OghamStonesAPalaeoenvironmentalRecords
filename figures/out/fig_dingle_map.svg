@@ -593,13 +593,13 @@
 <path d="M74.0,1415.1h169.5M74.0,1406.1v18M243.5,1406.1v18" stroke="#000" stroke-width="3"/>
 <text x="158.7" y="1399.1" text-anchor="middle" font-family="Fira Sans" font-size="24" fill="#1f1f1d" stroke="#dce9f1" stroke-width="5" paint-order="stroke">10 km</text>
 <circle cx="44" cy="1487.0630389811386" r="7" fill="#166534"/>
-<text x="78.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">findspot (E53), 257 coordinates</text>
-<circle cx="463.0" cy="1487.0630389811386" r="11" fill="#4c1d95" stroke="#000" stroke-width="1.5"/>
-<text x="497.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">record site, km from Dingle town</text>
-<rect x="895.0" y="1475.0630389811386" width="32" height="24" rx="4" fill="#fff" stroke="#000" stroke-width="3"/>
-<text x="939.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Corkaguiny barony</text>
-<rect x="1186.0" y="1475.0630389811386" width="32" height="24" rx="4" fill="none" stroke="#4c1d95" stroke-width="3"/>
-<text x="1230.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Kilmore townland (OSM)</text>
+<text x="78.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">findspot (E53), 257 items</text>
+<circle cx="395.0" cy="1487.0630389811386" r="11" fill="#4c1d95" stroke="#000" stroke-width="1.5"/>
+<text x="429.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">record site, km from Dingle town</text>
+<rect x="827.0" y="1475.0630389811386" width="32" height="24" rx="4" fill="#fff" stroke="#000" stroke-width="3"/>
+<text x="871.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Corkaguiny barony</text>
+<rect x="1118.0" y="1475.0630389811386" width="32" height="24" rx="4" fill="none" stroke="#4c1d95" stroke-width="3"/>
+<text x="1162.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Kilmore townland (OSM)</text>
 <text x="34" y="1535.0630389811386" font-family="Fira Sans" font-size="24" font-style="italic" fill="#55544f">Map data: © OpenStreetMap contributors (ODbL), Natural Earth, Wikidata</text>
 <rect x="34" y="1605.0630389811386" width="40" height="40" rx="6" fill="#000" stroke="#000" stroke-width="1"/>
 <text x="54.0" y="1633.9" font-family="Fira Sans" font-size="26" font-weight="500" fill="#fff" text-anchor="middle">C</text>
