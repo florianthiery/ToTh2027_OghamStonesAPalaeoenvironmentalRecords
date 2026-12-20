@@ -16,6 +16,7 @@ ret = {r['station']: r for r in json.load(open(os.path.join(HERE, 'data_eval/ret
 import re
 _ttl = open(os.path.join(HERE, 'data/dingle_proto.ttl'), encoding='utf8').read()
 _k = [int(x) for x in re.findall(r'Age \(Chron\d\): (\d+) samples in window', _ttl)]
+DATASET_STATEMENTS = len(re.findall(r'samples in window', _ttl))  # one statement per age model and dataset
 KIL_EVERY, KIL_ONE = min(_k), max(_k) - min(_k)  # samples inside under every Kilmore age model, and under one only
 hp = json.load(open(os.path.join(HERE, 'data_eval/hub_pair.json'), encoding='utf8'))
 PAD, TH = 28, 76
@@ -64,7 +65,7 @@ gb.pframe(f, xB, R1, wB, HA); title(f, xB + PAD, R1 + 22, 'B', 'Questions the gr
 qs = [('Stones with a reading statement inside the hub?', f"{hp['stones_in_hub']} of {hp['stones']}"),
       ('Kilmore samples in AD 400\u2013700 under every age model, under one only?', f'{KIL_EVERY} | {KIL_ONE}'),
       ('Window statements typed vague, FW?', f"{hp['window_by_type']['Vagueness']} | {hp['window_by_type']['FuzzinessWobbliness']}"),
-      ('Dataset statements typed FW?', f"{hp['coverage_by_type']['FuzzinessWobbliness']} of {hp['coverage_by_type']['FuzzinessWobbliness']}")]
+      ('Dataset statements typed FW?', f"{hp['coverage_by_type']['FuzzinessWobbliness']} of {DATASET_STATEMENTS}")]
 y = R1 + TH + 30
 for q, a in qs:
     pw_ = max(110, tw(a, 28, 700) + 36); lines = wrap(q, wB - 2 * PAD - pw_ - 24)

@@ -23,7 +23,7 @@ def case(s, y0, title, tag, centre, left, right, note, letter=None):
 
 def fig_pattern():
     s = Fig(1760, 900)
-    case(s, 20, "Ogham: one reading of Gigha 1", "doubt carried by the statement, not by the stone",
+    case(s, 20, "Ogham: one reading of Gigha 1", "the reified AMT statement drawn as an E13; the doubt sits in the statement, not in the stone",
          ("crm:E13 Attribute Assignment", ["weight 0.18 (a modelling rule)"]),
          [("Gigha 1, CIIC 506", ["crm:E22 Human-Made Object"], GREEN, "P140 assigned attribute to"),
           ("Reading, OG(H)AM edition", ["crm:E33 Linguistic Object"], GREY, "P141 assigned"),

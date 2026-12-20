@@ -5,7 +5,7 @@
 <rect x="38" y="34" width="40" height="40" rx="6" fill="#000"/>
 <text x="58.0" y="55.0" text-anchor="middle" dominant-baseline="central" font-size="26" font-weight="500" fill="#fff">A</text>
 <text x="92.0" y="48.0" text-anchor="start" dominant-baseline="central" font-size="22" font-weight="500" fill="#1f1f1d">Ogham: one reading of Gigha 1</text>
-<text x="92.0" y="76.0" text-anchor="start" dominant-baseline="central" font-size="18" fill="#55544f">doubt carried by the statement, not by the stone</text>
+<text x="92.0" y="76.0" text-anchor="start" dominant-baseline="central" font-size="18" fill="#55544f">the reified AMT statement drawn as an E13; the doubt sits in the statement, not in the stone</text>
 <rect x="730.0" y="190.0" width="300.0" height="100.0" rx="6" fill="#9a3412" stroke="#000" stroke-width="1.2"/>
 <text x="742.0" y="227.7" text-anchor="start" dominant-baseline="central" font-size="20" font-weight="500" fill="#fff">crm:E13 Attribute Assignment</text>
 <text x="742.0" y="253.0" text-anchor="start" dominant-baseline="central" font-size="19" fill="#fff">weight 0.18 (a modelling rule)</text>

@@ -60,8 +60,8 @@
 <rect x="17.0" y="624" width="390" height="130" rx="16" fill="#166534" stroke="#000" stroke-width="2"/>
 <rect x="66.5" y="636.0" width="291.0" height="34" rx="17.0" fill="#9a3412" stroke="#000" stroke-width="1.5"/>
 <text x="212.0" y="661.2" font-family="Fira Sans" font-size="24" font-weight="500" fill="#fff" text-anchor="middle">E22 Human-Made Object</text>
-<text x="212.0" y="708.0" font-family="Fira Sans" font-size="28" font-weight="500" fill="#fff" text-anchor="middle">Ogham stone items</text>
-<text x="212.0" y="738.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#fff" text-anchor="middle">256 Wikidata items</text>
+<text x="212.0" y="708.0" font-family="Fira Sans" font-size="28" font-weight="500" fill="#fff" text-anchor="middle">Wikidata Ogham items</text>
+<text x="212.0" y="738.0" font-family="Fira Sans" font-size="24" font-weight="400" fill="#fff" text-anchor="middle">256 concept items, typed E22</text>
 <rect x="17.0" y="926" width="390" height="130" rx="16" fill="#e2e8f0" stroke="#000" stroke-width="2"/>
 <rect x="148.5" y="938.0" width="127.0" height="34" rx="17.0" fill="#9a3412" stroke="#000" stroke-width="1.5"/>
 <text x="212.0" y="963.2" font-family="Fira Sans" font-size="24" font-weight="500" fill="#fff" text-anchor="middle">E53 Place</text>
