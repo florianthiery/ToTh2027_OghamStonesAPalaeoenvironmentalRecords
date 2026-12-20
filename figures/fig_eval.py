@@ -13,6 +13,10 @@ from fig_case_stone import title, GREEN
 HERE = gb.HERE
 GREY = '#e2e8f0'
 ret = {r['station']: r for r in json.load(open(os.path.join(HERE, 'data_eval/retention.json'), encoding='utf8'))}
+import re
+_ttl = open(os.path.join(HERE, 'data/dingle_proto.ttl'), encoding='utf8').read()
+_k = [int(x) for x in re.findall(r'Age \(Chron\d\): (\d+) samples in window', _ttl)]
+KIL_EVERY, KIL_ONE = min(_k), max(_k) - min(_k)  # samples inside under every Kilmore age model, and under one only
 hp = json.load(open(os.path.join(HERE, 'data_eval/hub_pair.json'), encoding='utf8'))
 PAD, TH = 28, 76
 
@@ -58,7 +62,7 @@ for ln in wrap(f"The {o['terms']} Ogham classes reach {nd} CRM classes; {e22} of
 # ---- B: what the graphs answer
 gb.pframe(f, xB, R1, wB, HA); title(f, xB + PAD, R1 + 22, 'B', 'Questions the graphs answer')
 qs = [('Stones with a reading statement inside the hub?', f"{hp['stones_in_hub']} of {hp['stones']}"),
-      ('Kilmore samples in AD 400\u2013700 under every age model, under one only?', '6 | 1'),
+      ('Kilmore samples in AD 400\u2013700 under every age model, under one only?', f'{KIL_EVERY} | {KIL_ONE}'),
       ('Window statements typed vague, FW?', f"{hp['window_by_type']['Vagueness']} | {hp['window_by_type']['FuzzinessWobbliness']}"),
       ('Dataset statements typed FW?', f"{hp['coverage_by_type']['FuzzinessWobbliness']} of {hp['coverage_by_type']['FuzzinessWobbliness']}")]
 y = R1 + TH + 30
@@ -68,7 +72,7 @@ for q, a in qs:
     for i, ln in enumerate(lines): f.text(xB + PAD, mid - (len(lines) - 1) * 16 + i * 32, ln, gb.MIN_TYPE, 400, INK, 'start')
     f.o.append(f'<rect x="{xB + wB - PAD - pw_}" y="{mid - 24}" width="{pw_}" height="48" rx="24" fill="{CLS}" stroke="#000" stroke-width="1.5"/>')
     f.text(xB + wB - PAD - pw_ / 2, mid + 10, a, 28, 700, '#fff'); y += 36 + 32 * len(lines) + 10
-f.text(xB + PAD, R1 + HA - 28, 'Each answer is a SPARQL count on the graphs.', gb.MIN_TYPE, 400, MUT, 'start')
+f.text(xB + PAD, R1 + HA - 28, 'Each answer is a count on the graphs.', gb.MIN_TYPE, 400, MUT, 'start')
 
 # ---- C: which doubt is typed
 CY = R1 + HA + 16

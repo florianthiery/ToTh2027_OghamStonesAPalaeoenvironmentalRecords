@@ -67,7 +67,7 @@ f.text(gb.W / 2, 6 + TH + PHH + 40, 'Photos: Florian Thiery, 3 August 2019, CC B
 
 # ---- A: map
 gb.pframe(f, 6, ROW, gb.W - 12, HA)
-title(f, 6 + PAD, ROW + 22, 'B', 'Findspots of Ogham stones in the barony of Corkaguiny and four record sites')
+title(f, 6 + PAD, ROW + 22, 'B', 'Findspots of Ogham items in the barony of Corkaguiny and four record sites')
 mx, my = 6 + PAD, ROW + TH
 X, Y, mh = gb.basemap(f, mx, my, MW, LON0, LON1, LAT0, LAT1, latc, 'dm', 1.2, grid=None, labels=False, detail=(3, False), cities=None, landfile=LF)
 f.o.append('<g clip-path="url(#dm)">')

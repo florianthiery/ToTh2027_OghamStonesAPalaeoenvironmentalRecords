@@ -11,13 +11,15 @@ Run (Windows cmd, one line):
   cd /d C:\\git\\figures-tmp-help\\toth2027\\figures && pip install resvg_py pillow && python fig_dingle_proxies.py
 Output: out/fig_dingle_proxies.svg and .png (1760 px wide).
 """
-import json, os
+import csv, json, os
 import geo_blocks as gb
 from geo_blocks import tw, INK, MUT, CLS, TERM, INST, AMB
 
 HERE = gb.HERE
 GREEN = '#166534'
 DATA = json.load(open(os.path.join(HERE, 'data_dingle/proxies.json'), encoding='utf8'))
+_rows = [r for r in csv.DictReader(open(os.path.join(HERE, 'data/ogham_in_corkaguiny.csv'), encoding='utf8')) if r['in_corkaguiny'] == '1']
+LOCATIONS = len({(r['lat'], r['lon']) for r in _rows})  # distinct coordinate pairs of the items inside the hub
 
 
 def pill(f, x, y, text, fill, tc='#fff', size=gb.MIN_TYPE, h=34, anchor='start'):
@@ -82,8 +84,8 @@ def main():
     n = DATA['chain']
     win = inst(f, CX, top, NW, 'E52 Time-Span', 'Ogham window AD 400\u2013700', 'working assumption')
     prd = inst(f, CX, win['y1'] + GAP + 22, NW, 'E12 Production', 'Making of the stones', 'carries the window')
-    stn = inst(f, CX, prd['y1'] + GAP + 22, NW, 'E22 Human-Made Object', 'Ogham stones', f"{n['stones']} inside the hub", GREEN, '#fff')
-    loc = inst(f, CX, stn['y1'] + GAP + 22, NW, 'E53 Place', 'Stone locations', f"{n['coordinates']} coordinates")
+    stn = inst(f, CX, prd['y1'] + GAP + 22, NW, 'E22 Human-Made Object', 'Ogham stone items', f"{n['stones']} Wikidata items", GREEN, '#fff')
+    loc = inst(f, CX, stn['y1'] + GAP + 22, NW, 'E53 Place', 'Stone locations', f"{n['coordinates']} coordinates, {LOCATIONS} places")
     hub = inst(f, CX, loc['y1'] + GAP + 22, NW, 'E53 Place', 'Corkaguiny barony', f"{n['hub_wikidata']} \u00b7 OSM {n['hub_osm']}")
     link(f, (prd['cx'], prd['y0']), (win['cx'], win['y1']), ['P4 has time-span'])
     link(f, (stn['cx'], stn['y0']), (prd['cx'], prd['y1']), ['P108i was', 'produced by'])

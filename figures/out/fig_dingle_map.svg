@@ -19,7 +19,7 @@
 <text x="880.0" y="435.5" font-family="Fira Sans" font-size="24" font-weight="400" fill="#55544f" text-anchor="middle">Photos: Florian Thiery, 3 August 2019, CC BY 4.0</text>
 <rect x="34" y="495.5" width="40" height="40" rx="6" fill="#000" stroke="#000" stroke-width="1"/>
 <text x="54.0" y="524.3" font-family="Fira Sans" font-size="26" font-weight="500" fill="#fff" text-anchor="middle">B</text>
-<text x="90.0" y="525.5" font-family="Fira Sans" font-size="28" font-weight="500" fill="#1f1f1d" text-anchor="start">Findspots of Ogham stones in the barony of Corkaguiny and four record sites</text>
+<text x="90.0" y="525.5" font-family="Fira Sans" font-size="28" font-weight="500" fill="#1f1f1d" text-anchor="start">Findspots of Ogham items in the barony of Corkaguiny and four record sites</text>
 <clipPath id="dm"><rect x="34" y="549.5" width="1692" height="905.6"/></clipPath>
 <rect x="34" y="549.5" width="1692" height="905.6" fill="#dce9f1"/><g clip-path="url(#dm)">
 <path d="M257.0,1235.1 L256.8,1235.1 L256.8,1234.8 L257.0,1234.8 L257.0,1235.1Z" fill="#f3f0e7" stroke="#b3b0a4" stroke-width="1.2"/>
