@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1760" height="2695" viewBox="0 0 1760 2695"><rect width="1760" height="2695" fill="#ffffff"/><defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#000"/></marker></defs><rect x="6.0" y="1583.1" width="1748.0" height="1100.0" rx="18" fill="#fff" stroke="#c5cdd9" stroke-width="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1760" height="2645" viewBox="0 0 1760 2645"><rect width="1760" height="2645" fill="#ffffff"/><defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#000"/></marker></defs><rect x="6.0" y="1583.1" width="1748.0" height="1050.0" rx="18" fill="#fff" stroke="#c5cdd9" stroke-width="4"/>
 <rect x="6.0" y="473.5" width="1748.0" height="1093.6" rx="18" fill="#fff" stroke="#c5cdd9" stroke-width="4"/>
 <rect x="6.0" y="6.0" width="1748.0" height="451.5" rx="18" fill="#fff" stroke="#c5cdd9" stroke-width="4"/>
 <rect x="34" y="28" width="40" height="40" rx="6" fill="#000" stroke="#000" stroke-width="1"/>
@@ -593,13 +593,13 @@
 <path d="M74.0,1415.1h169.5M74.0,1406.1v18M243.5,1406.1v18" stroke="#000" stroke-width="3"/>
 <text x="158.7" y="1399.1" text-anchor="middle" font-family="Fira Sans" font-size="24" fill="#1f1f1d" stroke="#dce9f1" stroke-width="5" paint-order="stroke">10 km</text>
 <circle cx="44" cy="1487.0630389811386" r="7" fill="#166534"/>
-<text x="78.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">findspot (E53), 257 items</text>
-<circle cx="395.0" cy="1487.0630389811386" r="11" fill="#4c1d95" stroke="#000" stroke-width="1.5"/>
-<text x="429.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">record site, km from Dingle town</text>
-<rect x="827.0" y="1475.0630389811386" width="32" height="24" rx="4" fill="#fff" stroke="#000" stroke-width="3"/>
-<text x="871.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Corkaguiny barony</text>
-<rect x="1118.0" y="1475.0630389811386" width="32" height="24" rx="4" fill="none" stroke="#4c1d95" stroke-width="3"/>
-<text x="1162.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Kilmore townland (OSM)</text>
+<text x="78.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">findspots (E53), 257</text>
+<circle cx="339.0" cy="1487.0630389811386" r="11" fill="#4c1d95" stroke="#000" stroke-width="1.5"/>
+<text x="373.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">record site, km from Dingle town</text>
+<rect x="771.0" y="1475.0630389811386" width="32" height="24" rx="4" fill="#fff" stroke="#000" stroke-width="3"/>
+<text x="815.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Corkaguiny barony</text>
+<rect x="1062.0" y="1475.0630389811386" width="32" height="24" rx="4" fill="none" stroke="#4c1d95" stroke-width="3"/>
+<text x="1106.0" y="1495.1" font-family="Fira Sans" font-size="24" font-weight="400" fill="#1f1f1d" text-anchor="start">Kilmore townland (OSM)</text>
 <text x="34" y="1535.0630389811386" font-family="Fira Sans" font-size="24" font-style="italic" fill="#55544f">Map data: © OpenStreetMap contributors (ODbL), Natural Earth, Wikidata</text>
 <rect x="34" y="1605.0630389811386" width="40" height="40" rx="6" fill="#000" stroke="#000" stroke-width="1"/>
 <text x="54.0" y="1633.9" font-family="Fira Sans" font-size="26" font-weight="500" fill="#fff" text-anchor="middle">C</text>
